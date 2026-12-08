@@ -1,6 +1,6 @@
 {
-  "build_number": 8,
-  "sha": "e38506a97dbfa0673a9bfc5824f3179e2fbe1470",
-  "sha256": "33be4bea44adecdb9d1f96318d007094c5f013dc96f29ad71d8d4a235c6911fe",
-  "version": "0.5.0"
+  "build_number": 9,
+  "sha": "71f81a36904e1cf4c7a832c143ca52daf73e5668",
+  "sha256": "5a20b49e8443e7ba20915010ac0882e5142fcda04aa2569cce82accda21e42a3",
+  "version": "0.5.1"
 }
