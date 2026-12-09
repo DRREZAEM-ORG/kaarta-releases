@@ -3,6 +3,14 @@
   <channel>
     <title>kaarta (windows-x86_64)</title>
     <item>
+      <title>0.5.2</title>
+      <pubDate>Wed, 09 Dec 2026 04:31:49 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/DRREZAEM-ORG/kaarta-releases/releases/download/v0.5.2/kaarta-0.5.2-windows-x86_64-setup.exe" length="94350478" type="application/octet-stream" sparkle:edSignature="1LIaJ6RGyHV0jrHqBe0hgBnfbEnPqU3u6Z4l9QCTsWMt5233pKTGR67go76tB9lDD3eiguhhCidiODfIMBELCA=="/>
+    </item>
+    <item>
       <title>0.5.1</title>
       <pubDate>Tue, 08 Dec 2026 03:21:21 +0000</pubDate>
       <sparkle:version>9</sparkle:version>

@@ -3,6 +3,14 @@
   <channel>
     <title>kaarta (macos-x86_64)</title>
     <item>
+      <title>0.5.2</title>
+      <pubDate>Wed, 09 Dec 2026 04:31:49 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>11.3</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/DRREZAEM-ORG/kaarta-releases/releases/download/v0.5.2/kaarta-0.5.2-macos-x86_64.dmg" length="154571665" type="application/octet-stream" sparkle:edSignature="G+8RwDTcynssI3X/veJ28J6oQXr4prFD1gCDzHjEGfjt/zzlTz7B2yjdcPgKcE/y3i3aw0r+PvdAmMn6fhZcCw=="/>
+    </item>
+    <item>
       <title>0.5.1</title>
       <pubDate>Tue, 08 Dec 2026 03:21:21 +0000</pubDate>
       <sparkle:version>9</sparkle:version>
